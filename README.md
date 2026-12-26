@@ -16,7 +16,7 @@ char hello_world[HIGH][LENGTH] = {
 <h1 align="center">👾 Welcome! o/ 👾</h1>
 <h3 align="center">Here I post cool stuff I make :D</h3>
 <div align="center">
-I'm a second-semester Computer Science student. I'm primarily familiar with C, C++, and Python.  
+I'm a second-semester Computer Science student at Universidade Estadual de Santa Cruz (UESC). I'm primarily familiar with C, C++, and Python.  
 I started my programming journey with C, and my current focus is on object-oriented programming and programming logic.  
   
 I have a particular interest in computational thinking, algorithm design, and the mathematical logic behind problem-solving. I enjoy investigating how machines can approach problems, developing algorithms to model decision-making, search strategies, optimization, and other computational processes.  
@@ -41,6 +41,13 @@ I also have an appreciation for linguistics, theology, and literature, which I e
 &nbsp;  
 &nbsp;  
 &nbsp;  
+
+### 🎯 Current Projects:
+- [ Pessoal ] Projeto Submarino: simular na Unity a navegação de um submarino de forma simplificada, e talvez evoluir para um jogo funcional no estilo 'caça-ao-tesouro'
+- [ Pessoal ] Roguelike em C/C++: inspirado nas mecânicas de NetHack, o desafio é fazer um jogo com código fonte complexo e eficiente em uma linguagem de médio/baixo nível. 
+- [ Projeto de Pesquisa ] Projeto Oceano: experiência de Realidade Virtual voltada para o aprendizado de crianças, com foco no ecossistema marinho. Desenvolvido por alunos de Ciência da Computação da UESC
+- [ Projeto de Extensão ] Contribuições à Empresa Júnior de Tecnologia (TecnoJR) da UESC
+
 <h1 align="center">GitHub Stats</h1>
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api/top-langs?username=isabella738&langs_count=3&theme=dark_github"/>
