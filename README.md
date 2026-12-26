@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,python,ts,nodejs,mysql,git,unity,blender&size=20" />
+</p>
+  
 ```c
 #define HIGH 4
 #define LENGTH 75
@@ -6,7 +10,7 @@ char hello_world[HIGH][LENGTH] = {
   "| |_| | | __| | |   | |   | . |   | || || | | . | |  | | | |   |  . |  | |",
   "|  _  | | _|  | |_  | |_  | | |   |  ' '  | | | | |  --' | |_  |  | |  |_|",
   "|_| |_| |___| |___| |___| '___'    \_/ \_/  '___' |_|\_\ |___| |___.'   O ",
-}
+} 
 ```
 <code>
 <h1 align="center">👾 Welcome! o/ 👾</h1>
@@ -28,9 +32,9 @@ I also have an appreciation for linguistics, theology, and literature, which I e
 &nbsp;  
 
 <p align="center">
-  <img src="tetris.gif" alt="tetris" width="250">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="combat.gif" alt="acecombat" width="250">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="pacman.gif" alt="pacman" width="250">
+  <img src="tetris.gif" alt="tetris" width="200">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="combat.gif" alt="acecombat" width="200">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="pacman.gif" alt="pacman" width="200">
 </p>
 <code>In order: TETRIS, ACE-COMBAT, PACMAN, all avaiable in my repositories.</code>  
 &nbsp;  
